@@ -1,7 +1,7 @@
-This is the javascript that gets sent to the web browser.
+This is the [javascript that gets sent](https://github.com/angular/protractor/blob/db2ac651eb6f64d31aa93952667e1d0759cd9394/lib/clientsidescripts.js) to the web browser (note this example is out of date).
 
 ```javascript
-// Protractor.waitForAngular()
+/* Protractor.waitForAngular() */
 try { return (function (rootSelector, callback) {
   var el = document.querySelector(rootSelector);
 
